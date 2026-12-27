@@ -1,0 +1,26 @@
+name: build
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  macos:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - name: Baixar DPF
+        run: git clone --depth 1 https://github.com/DISTRHO/DPF.git dpf
+      - uses: distrho/dpf-makefile-action@v1
+        with:
+          target: macos-intel
+
+  linux:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Baixar DPF
+        run: git clone --depth 1 https://github.com/DISTRHO/DPF.git dpf
+      - uses: distrho/dpf-makefile-action@v1
+        with:
+          target: linux-x86_64

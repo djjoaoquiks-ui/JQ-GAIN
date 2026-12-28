@@ -6,11 +6,11 @@ on:
 
 jobs:
   macos:
-    runs-on: macos-14
+    runs-on: macos-15
     steps:
       - uses: actions/checkout@v4
       - name: Baixar DPF
-        run: git clone --depth 1 https://github.com/DISTRHO/DPF.git dpf
+        run: git clone --depth 1 --recursive https://github.com/DISTRHO/DPF.git dpf
       - uses: distrho/dpf-makefile-action@v1
         with:
           target: macos-intel
@@ -20,7 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Baixar DPF
-        run: git clone --depth 1 https://github.com/DISTRHO/DPF.git dpf
+        run: git clone --depth 1 --recursive https://github.com/DISTRHO/DPF.git dpf
       - uses: distrho/dpf-makefile-action@v1
         with:
           target: linux-x86_64

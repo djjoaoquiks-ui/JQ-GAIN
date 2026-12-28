@@ -9,8 +9,11 @@ dgl:
 plugins:
 	$(MAKE) -C plugins/JQGain
 
+features:
+	$(MAKE) -C plugins/JQGain features
+
 clean:
 	$(MAKE) clean -C plugins/JQGain
 	$(MAKE) clean -C dpf/dgl
 
-.PHONY: all dgl plugins clean
+.PHONY: all dgl plugins features clean

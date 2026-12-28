@@ -21,6 +21,7 @@ protected:
     /* Information */
     const char* getLabel() const override       { return "JQGain"; }
     const char* getMaker() const override       { return "DJ Joao Quiks"; }
+    const char* getLicense() const override     { return "Proprietary"; }
     const char* getDescription() const override
     {
         return "Volume sem distorcer: ganho + clipper suave + teto em -1 dB.";

@@ -10,6 +10,8 @@ FILES_UI = \
 	UIJQGain.cpp
 
 DPF_PATH = ../../dpf
+DPF_TARGET_DIR = ../../bin
+DPF_BUILD_DIR = ../../build/JQGain
 
 include $(DPF_PATH)/Makefile.plugins.mk
 
